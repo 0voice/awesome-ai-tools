@@ -839,6 +839,7 @@
 | Khan Academy | AI 学习伙伴 Khanmigo 辅导 | 免费 | 低 | K12 学生 | [点击进入](https://www.khanacademy.org/) |
 | Coursera | AI 课程推荐、学习辅助 | 部分免费 | 中 | 在线学习者 | [点击进入](https://www.coursera.org/) |
 | Udemy | AI 课程推荐、学习路径 | 部分免费 | 中 | 职业学习者 | [点击进入](https://www.udemy.com/) |
+| aicertexams.com | 免费限时 Claude 认证模拟考试与备考练习平台（支持 CCAR-F 等认证题库与解析） | 免费 | 低 | AI 学习者、开发者、认证备考者 | [aicertexams.com](https://aicertexams.com/) |
 
 ### **其他实用工具** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
