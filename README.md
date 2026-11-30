@@ -379,6 +379,7 @@
 | 即时设计（JS.Design） | 在线协作设计工具，内嵌 AI 文生图插件，根据文字描述生成可编辑的设计稿和图像素材（界面图、插画风格图像等） | 免费基础版 | 低 | UI/UX 设计师、产品经理 | [点击进入](https://js.design/) |
 | 墨刀 AI | AI 原型设计，一句话生成高保真原型 | 免费基础版 | 低 | 产品经理、UI/UX 设计师 | [点击进入](https://modao.cc/) |
 | Uizard | 手绘草图转 UI 原型，主题生成 | 免费基础版 | 低 | 产品经理、初创团队 | [点击进入](https://uizard.io/) |
+| Kite (kite.new) | 面向 AI 智能体的协作设计画布，Claude、ChatGPT、Cursor、Codex 通过托管 MCP 在同一文件中绘制可编辑图层（Frame、文本、组件、自动布局），可复制到 Figma 或导出 HTML/React/Tailwind | 免费基础版 | 低 | UI/UX 设计师、产品团队、开发者 | [点击进入](https://kite.new) |
 | Visme | AI 数据可视化，信息图表、演示文稿生成 | 免费基础版 | 中 | 营销人员、教育工作者 | [点击进入](https://www.visme.co/) |
 
 ### **3D设计与建模** 
