@@ -246,6 +246,7 @@
 | Hemingway Editor | 文本可读性分析、简化建议、被动语态检测 | 免费在线版 | 低 | 作者、编辑、内容创作者 | [点击进入](http://www.hemingwayapp.com/) |
 | UnAIMyText | 免费AI人性化工具，将AI生成文本转为更像人写的内容| 免费 | 低 | 博客作者、营销人员 | [点击进入](https://unaimytext.com/) |
 | GPTZero | AI内容检测与人性化改写 | 免费版有限功能 | 低 | 教育工作者、内容审核 | [点击进入](https://gptzero.me/) |
+| EndSchool | AI内容人性化改写、AI检测、文档处理，检测通过率领先 | 免费版基础功能 | 低 | 学生、内容创作者、教育工作者 | [点击进入](https://endschool.today/) |
 
 ### **办公文档与职场写作** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
