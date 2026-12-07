@@ -453,6 +453,7 @@
 |waoowaoo|一款基于 AI 技术的短剧/漫画视频制作工具，支持从小说文本自动生成分镜、角色、场景，并制作成完整视频。|部分免费|中|ai短剧、漫剧创作者|[点击进入](https://github.com/saturndec/waoowaoo)|
 |huobao-drama| 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》 |目前开源免费|中|ai短剧、漫剧制作者|[点击进入](https://github.com/chatfire-AI/huobao-drama)|
 |Vision-Agents|专为实时视频 AI 而打造，低延迟|开发者每月可获得 333,000 分钟的参与时长，还可通过 Maker 计划获得额外积分|中|直播博主|[点击进入](https://github.com/GetStream/Vision-Agents)|
+| 万有影力 | 节点式无限画布 AI 视频工作台，支持角色三视图锁定、分镜首帧矩阵、Seedance 2.5 / Wan 3.0 / MiniMax H3 多模型图生视频 | 在线体验、按量计费 | 低 | AI短剧/漫剧创作者、电商短视频运营 | [点击进入](https://wyyl.pro/) |
 
 ### **视频剪辑与制作** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
@@ -744,6 +745,7 @@
 | Genkit | 开源 AI 应用开发框架、统一 API | 开源免费 | 中 | 多模型开发者 | [点击进入](https://github.com/google/genkit) |
 | Vercel AI Gateway | 一键调用数百种 AI 模型 | 免费 | 中 | AI 应用开发者 | [点击进入](https://vercel.com/ai-gateway) |
 | MuleSoft Vibes | AI 生成 API 规范、语义验证 | 免费试用 | 中 | API 开发者 | [点击进入](https://www.mulesoft.com/) |
+| 万有引力 (lxmone.xyz) | 多模态 AI API 聚合网关，一个 Key 统一调用 80+ 视频、图像与大语言模型（兼容 OpenAI/Anthropic 接口） | 公开透明单价、按量计费 | 低 | AI 应用与工作流开发者 | [点击进入](https://lxmone.xyz/) |
 
 ### **其他实用工具** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
