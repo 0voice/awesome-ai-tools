@@ -387,6 +387,7 @@
 | Lummi | AI 素材图库，智能搜索 | 免费基础版 | 低 | 设计师、内容创作者 | [点击进入](https://www.lummi.ai/) |
 | Synthesia | AI 虚拟人视频生成，多语言语音播报 | 有限免费 | 中 | 企业培训、营销视频制作 | [点击进入](https://www.synthesia.io/) |
 | Magnific AI | 图像放大与增强，细节恢复 | 有限免费 | 中 | 专业设计师、摄影师 | [点击进入](https://magnific.ai/) |
+| Mint Modeler | 文本或参考图生成与修改静态 3D 模型（GLB），含远程 MCP 与免费 CC0 模型库 | CC0 模型库免费 / 生成消耗 Credits | 低 | 3D 设计师、游戏与网页开发者 | [点击进入](https://mint.gg/) |
 
 ### **Logo与品牌设计** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
