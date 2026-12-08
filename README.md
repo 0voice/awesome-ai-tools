@@ -673,6 +673,7 @@
 | Blackbox AI | 代码生成、代码搜索、代码解释 | 免费 | 低 | 快速代码查询开发者 | [点击进入](https://www.blackbox.ai/) |
 | CodiumAI | 代码逻辑分析、测试用例生成 | 免费 | 中 | 重视代码质量的开发者 | [点击进入](https://www.codium.ai/) |
 |graphify|一个面向 AI 编码助手的技能|免费|低|快速代码查询开发者|[点击进入](https://github.com/safishamsi/graphify)|
+| IMBA Wallet Agent MCP | 开源 MIT AI 智能体支付 MCP 与 Ed25519 API：签发虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 与 20,000+ 礼品卡 | 免密钥文档 MCP 永久免费 / 开源 MIT | 低 | AI Agent 开发者、独立开发者 | [点击进入](https://github.com/IMBAwallet/agent-mcp) |
 
 ### **AIIDE编辑器原生集成** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
