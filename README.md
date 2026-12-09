@@ -470,6 +470,7 @@
 | Diffusion Studio Pro | 本地优先AI视频编辑、生成式AI | 免费 | 中 | 开发者、AI爱好者 | [点击进入](https://diffusion.studio/) |
 | AI Video Shortener | 长视频自动剪辑为短视频片段 | 免费 | 低 | 播客、访谈内容创作者 | [点击进入](https://sider.ai/) |
 |Text-To-Video-AI|文字转视频AI可本地部署|免费开源|中|社媒内容创作者|[点击进入](https://github.com/SamurAIGPT/Text-To-Video-AI)|
+| AISwapLab | 4秒–5分钟多人AI视频换人（<=14秒自动切片+FFmpeg拼接保留原声，支持同时映射8人）、多人照片换人与67款AI图像技能 | 注册送4.44免费积分（无需绑卡、无月费） | 低 | 短视频创作者、影视后期与设计人员 | [点击进入](https://aiswaplab.com) |
 
 
 ### **音频生成与编辑** 
