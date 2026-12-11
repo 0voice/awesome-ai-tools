@@ -371,6 +371,7 @@
 | Remover | ZMO.AI 出品，免费去除照片中不需要的物体、人物、文字和背景 | 免费无限次 | 低 | 电商、房地产、常规照片清理 | [点击进入](https://remover.zmo.ai/) |
 | Seamless Studio | AI 生成高质量原创模型图，无需昂贵摄影 | 免费基础版 | 低 | 设计师、电商卖家 | [点击进入](https://seamlessstudio.ai/) |
 | Magic Studio | AI 图像生成与编辑一体化平台 | 有限免费 | 低 | 内容创作者、设计师 | [点击进入](https://magicstudio.com/) |
+| **SelfieForge** | AI 职业形象照与社交头像生成（LinkedIn/简历/约会头像，一键生成多风格人像） | 每日 3 次免费体验，免订阅按需购买 | ⭐⭐ | 职场人 / 求职者 / 独立开发者 | [官网](https://selfieforge.com/) |
 
 ### **UI/UX设计工具** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
