@@ -528,6 +528,7 @@
 ### **综合平台与聚合工具** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
 |---|---|---|---|---|---|
+| 爱小乐 AiXiaole | 中文 AI 工具目录，216 款工具带实测评测与同类对比 | 免费 | 低 | 中文用户、选型者 | [点击进入](https://www.aixiaole.com/) |
 | WaveSpeedAI | 聚合50+音视频AI模型 | 注册送免费点数 | 中 | AI模型测试、开发者 | [点击进入](https://wavespeed.ai/) |
 |video-starter-kit|AI视频入门工具包|不完全免费|中|全球内容传播者|[点击进入](https://github.com/fal-ai-community/video-starter-kit)|
 |awesome-artificial-intelligence|ai学习以及工具|免费|中|ai初学者、ai爱好者|[点击进入](https://github.com/owainlewis/awesome-artificial-intelligence)|
