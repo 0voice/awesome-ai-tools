@@ -490,6 +490,7 @@
 | Adobe Podcast AI | AI降噪、消除混响、电平调整 | 免费 | 低 | 播客主、音频创作者 | [点击进入](https://podcast.adobe.com/) |
 |LocalAI|运行任何模型- llm，视觉，语音，图像，视频-在任何硬件上|免费|中|音频创作者|[点击进入](https://github.com/mudler/LocalAI)|
 |short-video-factory|一键生成产品营销与泛内容短视频，AI批量自动剪辑，高颜值跨平台桌面端工具|开源免费|中|营销视频创作者|[点击进入](https://github.com/YILS-LIN/short-video-factory)|
+| Name in Tune | 基于姓名与共同回忆创作英文歌曲礼物；录音前可编辑歌词，含 MP3/WAV 与私享礼物页 | 新账户 2 预览点数（14 天）；完整歌曲需一次性付费，$9 起 | 低 | 个人礼物制作与纪念日送礼者 | [点击进入](https://nameintune.com/) |
 
 
 
