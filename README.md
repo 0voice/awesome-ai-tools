@@ -771,6 +771,7 @@
 | 小猿AI | 超拟人老师、可视化讲题、全学科辅导 | 完全免费 | 低 | 中小学生、家长 | [点击进入](https://www.xiaoyuanai.com/) |
 | Question.AI | 作业帮手、数学求解、智能写作助理 | 免费 | 低 | 全学段学生 | [点击进入](https://question.ai/) |
 | Solvely | 全学科 AI 作业助手、拍照数学求解 | 免费版有限次数 | 低 | 各学科学生 | [点击进入](https://solvely.ai/) |
+| Chalk Talk | 语音 AI 家教，边讲解边在黑板上画图，并提供可拖动滑块的数学/物理互动模拟 | 注册送 10 次额度，物理模拟免登录 | 低 | 1–12 年级学生、家长 | [点击进入](https://www.chalktalk.space/) |
 | 小思AI | 拍照/输入解题、全学科支持、可无限追问 | 免费 | 低 | 中小学生 | [点击进入](https://www.aiww.com/) |
 | Photomath | 拍照数学解题、分步解析 | 免费基础版 | 低 | 数学学习者 | [点击进入](https://photomath.com/) |
 | Mathway | 代数、几何、微积分求解与分步解析 | 免费基础版 | 低 | 数学学习者 | [点击进入](https://mathway.com/) |
