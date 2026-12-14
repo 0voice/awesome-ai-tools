@@ -736,6 +736,7 @@
 | LlamaIndex | 文档检索、RAG、知识库开发 | 开源免费 | 高 | 开发者、文档 AI | [点击进入](https://github.com/run-llama/llama_index) |
 | n8n | 开源工作流自动化、连接 280+ 应用 | 开源免费 | 中 | 开发者、企业 IT | [点击进入](https://github.com/n8n-io/n8n) |
 | DeerFlow | 字节开源深度研究框架、AI+搜索+报告 | 开源免费 | 高 | 研究者、开发者 | [点击进入](https://github.com/bytedance/deer-flow) |
+| QuorumProof MCP | 只读远程 Streamable HTTP MCP 验证服务（域名 DNS/DMARC/SPF/CAA/DNSSEC 审计、.NET/SQL 舍入校验、AWS RDS 成本计算）及 MIT 离线校验 CLI | 免费公开 / 无需认证 | 低 | AI 智能体开发者、安全与运维工程师 | [点击进入](https://quorumproof.com/docs/) |
 
 ### **开发辅助与API工具** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
