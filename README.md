@@ -713,6 +713,7 @@
 |---|---|---|---|---|---|
 | MetaGPT RealDevWorld | 端到端 AI 自动化测试、多智能体协作 | 开源免费 | 中 | 测试工程师、DevOps | [点击进入](https://github.com/geekan/MetaGPT) |
 | Skyvern | AI 网页自动化测试与操作 | 开源免费 | 中 | RPA 团队、自动化测试 | [点击进入](https://github.com/skyvern-ai/skyvern) |
+| Moltskin Browser | 让 AI 助手在独立的 Chromium 环境中测试不同账号的邀请与审批流程，支持 MCP 和 Playwright | MIT 开源免费，外部模型费用另计 | 中 | 测试工程师、前端开发者 | [点击进入](https://github.com/yushui2022/Moltskin-Browser) |
 | BrowserStack AI | AI 测试智能体、低代码自动化 | 免费试用 | 中 | QA 团队、跨浏览器测试 | [点击进入](https://www.browserstack.com/) |
 | KAT Dev | AI 驱动 CI/CD 自动化 | 开源免费 | 高 | DevOps 团队 | [点击进入](https://github.com/kat-dev/kat-dev) |
 
