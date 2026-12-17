@@ -715,6 +715,7 @@
 | Skyvern | AI 网页自动化测试与操作 | 开源免费 | 中 | RPA 团队、自动化测试 | [点击进入](https://github.com/skyvern-ai/skyvern) |
 | BrowserStack AI | AI 测试智能体、低代码自动化 | 免费试用 | 中 | QA 团队、跨浏览器测试 | [点击进入](https://www.browserstack.com/) |
 | KAT Dev | AI 驱动 CI/CD 自动化 | 开源免费 | 高 | DevOps 团队 | [点击进入](https://github.com/kat-dev/kat-dev) |
+| agentest | 基于记录的 OpenTelemetry 追踪，离线、确定性地检查 AI 智能体实际做了什么，pytest 插件和 CLI，无需 LLM 评判 | 开源免费 | 低 | 开发 AI 智能体的工程师 | [点击进入](https://github.com/srpadmanabhuni/agentest) |
 
 ### **数据库与SQL工具** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
