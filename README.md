@@ -348,6 +348,7 @@
 | Stableboost | 基于 Stable Diffusion 的图像生成与优化 | 基础免费 | 中 | 设计师、AI 爱好者 | [点击进入](https://stableboost.io/) |
 | GPT-IMAGE-1 | OpenAI 新一代图像生成模型，通过文本生成高质量图片 | 有限免费 | 低 | 普通用户、设计师 | [点击进入](https://openai.com/gpt-image-1) |
 | Kling | 高质量图像与视频生成，可灵 AI 驱动 | 每日免费点数 | 低 | 短视频创作者、设计师 | [点击进入](https://kling.kuaishou.com/) |
+| 漫页AI | 在线小说转漫画工作台，提供 366 款原创漫画画风，支持角色定妆锁定、8 字段分镜、单页重绘及 ZIP/长图导出 | 新注册送体验积分；官网提供免登录免费教程与 MIT 开源分镜工具包 | 低 | 小说作者、漫画创作者、AI漫剧团队 | [点击进入](https://manye.cc) |
 
 
 ### **在线设计与图片编辑** 
