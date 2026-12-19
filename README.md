@@ -505,6 +505,7 @@
 | Mimic | 本地AI语音克隆、隐私保护 | 基础免费 | 中 | 注重隐私的创作者 | [点击进入](https://mimic.ai/) |
 | Google AI Studio TTS | Gemini 2.5 Flash TTS免费语音合成 | 免费 | 低 | Google用户、开发者 | [点击进入](https://aistudio.google.com/) |
 |JJYB_AI_VideoAutoCut|智能视频自动剪辑与AI解说工具（离线TTS、原创解说、混剪、AI配音）|基础免费|低|短视频制作|[点击进入](https://github.com/jianjieyiban/JJYB_AI_VideoAutoCut)|
+| 合音 HEYIN | 中文文字转语音、短视频旁白、多角色对白 | 免注册在线试听，每次最多50字，次数以页面为准。下载需登录并正式合成 | 低 | 短视频创作者、小说演播者 | [点击进入](https://www.heyintts.cn/) |
 
 
 ### **视频翻译与字幕** 
