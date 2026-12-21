@@ -490,6 +490,7 @@
 | Adobe Podcast AI | AI降噪、消除混响、电平调整 | 免费 | 低 | 播客主、音频创作者 | [点击进入](https://podcast.adobe.com/) |
 |LocalAI|运行任何模型- llm，视觉，语音，图像，视频-在任何硬件上|免费|中|音频创作者|[点击进入](https://github.com/mudler/LocalAI)|
 |short-video-factory|一键生成产品营销与泛内容短视频，AI批量自动剪辑，高颜值跨平台桌面端工具|开源免费|中|营销视频创作者|[点击进入](https://github.com/YILS-LIN/short-video-factory)|
+| Music AI Analyzer | 浏览器端本地免费BPM/调性检测 + AI风格拆解与提示词反推（支持ACE Music v1 Flash、Suno、Udio等其他开源模型） | 本地BPM/调性无限免费（含完整Sample预览与1次AI试用） | 低 | AI音乐创作者、制作人、DJ | [点击进入](https://musicaianalyzer.com/) |
 
 
 
