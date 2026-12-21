@@ -321,6 +321,7 @@
 | 天马 AI (开源) | 中文小说、故事、创意写作、可本地 | 开源免费 | 中 | 小说作者、创意写作爱好者 | [点击进入](https://github.com/TianMaAI/TianMa-Large-Language-Model) |
 | 易写作 (开源) | 轻量写作、大纲、文案、个人笔记 | 开源免费 | 低 | 个人、学生、轻量写作需求 | [点击进入](https://github.com/easy-write/easy-write) |
 |humanize-chinese|10 维度检测 + 120 条学术替换，7 种中文写作风格一键转换，可本地部署|开源免费|中|学术写作者、媒体工作者|[点击进入](https://github.com/voidborne-d/humanize-chinese)|
+| maliang-deai (开源) | 5 场景（小说/文章/学术/营销/技术；中英日韩）免 Key 本地去 AI 味扫描、Fact-Lock v2 事实锚点核验、GitHub SARIF CI 门禁、Agent Skill 与 9 工具独立 TypeScript MCP Server，可选接中文去 AI 味 API | 本地扫描与事实锁 MIT 开源免费；可选远端 API 免费账号每月 1,000 积分 | 低 | 小说作者、学术与技术写作者、自媒体运营、AI Agent 开发者 | [点击进入](https://github.com/Deng-m1/maliang-deai) |
 
 
 
