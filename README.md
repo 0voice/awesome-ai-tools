@@ -387,6 +387,7 @@
 | Lummi | AI 素材图库，智能搜索 | 免费基础版 | 低 | 设计师、内容创作者 | [点击进入](https://www.lummi.ai/) |
 | Synthesia | AI 虚拟人视频生成，多语言语音播报 | 有限免费 | 中 | 企业培训、营销视频制作 | [点击进入](https://www.synthesia.io/) |
 | Magnific AI | 图像放大与增强，细节恢复 | 有限免费 | 中 | 专业设计师、摄影师 | [点击进入](https://magnific.ai/) |
+| Seele AI | 从文字或参考图生成角色和道具模型，可设置面数、编辑材质 | 有限免费 | 低 | 游戏开发者、3D 美术 | [点击进入](https://www.seeles.ai/3d-generator) |
 
 ### **Logo与品牌设计** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
