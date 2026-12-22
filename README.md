@@ -259,6 +259,7 @@
 
 
 ### **浏览器插件类写作工具** 
+- [Image to Excel](https://imagetoexcel.io/) - AI vision table OCR tool converting borderless tables, receipts, and scanned PDFs into formula-ready Excel (`.xlsx`) and CSV files.
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
 |---|---|---|---|---|---|
 | Kimi 浏览器助手 | 一键总结网页/视频内容、划线解释、翻译 | 免费 | 低 | 学生、研究员、产品运营 | [点击进入](https://kimi.moonshot.cn/) |
