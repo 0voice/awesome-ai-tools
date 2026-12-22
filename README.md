@@ -522,6 +522,7 @@
 |Pixelle-Video|AI 全自动短视频制作|免费|低|内容创作者|[点击进入](https://github.com/AIDC-AI/Pixelle-Video)|
 |AI-Video-Transcriber|AI视频转录器|免费|中|内容创作者|[点击进入](https://github.com/wendy7756/AI-Video-Transcriber?tab=readme-ov-file)|
 |KrillinAI|集成了视频翻译、配音和语音克隆，支持横屏和竖屏格式|开源免费|中|多语言内容创作者|[点击进入](https://github.com/krillinai/KrillinAI?tab=readme-ov-file)|
+| 净影 VidTidy | AI 去除视频硬字幕与水印、高清修复、文案提取，支持 API 与远程 MCP 接入 | 注册送50积分 | 低 | 社媒内容创作者、跨境出海 | [点击进入](https://vidtidy.cn/) |
 
 
 
