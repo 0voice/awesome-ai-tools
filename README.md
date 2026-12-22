@@ -232,6 +232,7 @@
 | Sudowrite | 专业小说创作助手，基于场景的“草稿”流程，整合故事圣经、角色和世界观元素 | 免费试用 | 中 | 小说作者、创意写作者 | [点击进入](https://www.sudowrite.com/) |
 | NovelAI | AI辅助故事创作、互动式叙事、AI动漫图像生成 | 有限免费 | 中 | 网络作家、小说创作者 | [点击进入](https://novelai.net/) |
 | Novelcrafter | 专为长篇小说设计的AI写作助手 | 免费试用 | 中 | 小说创作者 | [点击进入](https://novelcrafter.com/) |
+| Quarry MCP | 连接外部 AI 助手，对照人物设定检查章节中的情节矛盾 | 免费检索和阅读，编辑需订阅，助手可能另行收费 | 中 | 小说作者 | [英文官网](https://thestoryshack.com/writer/ai-assisted-writing/) |
 | 彩云小梦 | 小说、故事、续写、创意写作、情节树自动生成多线剧情| 每日免费字数 | 低 | 网络作家、小说创作者 | [点击进入](https://if.caiyunai.com/) |
 | 灯果写作 | 小说、剧本、大纲、人物、情节创作 | 基础免费 | 中 | 网络作家、编剧 | [点击进入](https://www.dengguo.com/) |
 | 剧易写 | 剧本、分镜、台词、场景、人物管理 | 基础免费 | 中 | 编剧、导演、影视创作 | [点击进入](https://www.juyixie.com/) |
