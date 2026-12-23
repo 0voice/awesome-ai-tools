@@ -346,6 +346,7 @@
 | DreamStudio | Stability AI 官方 Web 界面，高度自定义图像生成 | 注册送免费点数 | 中 | Stable Diffusion 用户 | [点击进入](https://dreamstudio.ai/) |
 | NovelAI | 二次元/动漫风格图像生成，专攻插画和角色创作 | 有限免费 | 中 | 插画师、动漫爱好者 | [点击进入](https://novelai.net/) |
 | Stableboost | 基于 Stable Diffusion 的图像生成与优化 | 基础免费 | 中 | 设计师、AI 爱好者 | [点击进入](https://stableboost.io/) |
+| 轻画 AI（LightCanvas AI） | 文字生成插画、透明 PNG 和商品图，支持批量去背景 | 网页标准文生图免费免注册，验证账号后 API 每天免费 10 张标准图，HD 付费 | 低 | 设计师、独立开发者、电商卖家 | [点击进入](https://lightcanvasai.com/zh-hans/free-ai-image-generator/) |
 | GPT-IMAGE-1 | OpenAI 新一代图像生成模型，通过文本生成高质量图片 | 有限免费 | 低 | 普通用户、设计师 | [点击进入](https://openai.com/gpt-image-1) |
 | Kling | 高质量图像与视频生成，可灵 AI 驱动 | 每日免费点数 | 低 | 短视频创作者、设计师 | [点击进入](https://kling.kuaishou.com/) |
 
