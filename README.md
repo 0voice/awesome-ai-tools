@@ -1050,6 +1050,7 @@
 | Meta AI | 集成于 Facebook/Instagram/Messenger/WhatsApp，无需额外安装 | 免费 | 低 | Meta 生态用户 | [点击进入](https://www.meta.ai/) |
 | Soul AI 伴侣 | AI 赋能现实社交，提供话题建议、情感咨询、回复生成、志趣好友匹配 | 免费基础版 | 低 | 年轻人、社交需求者 | [点击进入](https://www.soulapp.com/) |
 | 小冰岛 | AI 社交虚拟岛，与 AI beings 互动 | 免费基础版 | 低 | 虚拟社交爱好者 | [点击进入](https://www.xiaoice.com/) |
+| Velorimi | 故事向 AI 角色扮演与互动剧场，支持情绪动态立绘、多角色群戏、可编辑长期记忆与世界书、10 种语言 | 免费起步+永久钻石 | 低 | 互动故事、角色扮演与创作爱好者 | [点击进入](https://velorimi.com/) |
 
 ### **生活服务与效率工具** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
