@@ -481,6 +481,7 @@
 | 昆仑万维 Mureka V8 | 中文AI音乐生成、人声表现力强 | 有限免费 | 低 | 国内音乐创作者 | [点击进入](https://mureka.ai/) |
 | Udio | AI音乐生成、社区分享 | 每日免费点数 | 低 | 音乐爱好者、创意者 | [点击进入](https://www.udio.com/) |
 | Soundful | 商用背景音乐生成 | 基础免费 | 低 | 视频创作者、播客主 | [点击进入](https://soundful.com/) |
+| MartLLM | 一个 API 接入 MiniMax、Suno、ElevenLabs 等多家音频模型，含音乐与人声克隆，每次调用前先报价 | 无免费额度，最低充值 $5 | 低 | 音乐制作人、视频创作者、独立开发者 | [点击进入](https://martllm.com/) |
 | beatoven.ai | 定制化背景音乐生成 | 有限免费 | 低 | 视频创作者、内容制作者 | [点击进入](https://beatoven.ai/) |
 | Wondera | AI音乐生成、高质量输出 | 有限免费 | 中 | 音乐创作者 | [点击进入](https://www.wondera.ai/) |
 | Moises AI Studio | AI音乐干声分离、人声转换、母带处理 | 基础免费 | 中 | 音乐人、混音师 | [点击进入](https://moises.ai/) |
