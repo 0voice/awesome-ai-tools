@@ -1394,3 +1394,5 @@
 若有工具推荐、问题反馈，可提交Issue，或联系我的GitHub：[https://github\.com/hahaisname](https://github.com/hahaisname)
 
 Star ⭐ 不迷路，持续更新优质AI工具！
+
+| PiCode AI | 面向开发者和团队的多模型 API 平台，一个接口接入 Claude、GPT、Gemini、DeepSeek、Grok、Kimi 等模型，提供 API Key 权限、用量成本管理及 Claude Code、Codex 接入文档 | 新客活动与任务额度，API 按量计费 | 中 | AI 开发者、编程团队 | [点击进入](https://picode.ai/) |
