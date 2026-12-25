@@ -387,6 +387,7 @@
 | Lummi | AI 素材图库，智能搜索 | 免费基础版 | 低 | 设计师、内容创作者 | [点击进入](https://www.lummi.ai/) |
 | Synthesia | AI 虚拟人视频生成，多语言语音播报 | 有限免费 | 中 | 企业培训、营销视频制作 | [点击进入](https://www.synthesia.io/) |
 | Magnific AI | 图像放大与增强，细节恢复 | 有限免费 | 中 | 专业设计师、摄影师 | [点击进入](https://magnific.ai/) |
+| [Sculta Studio](https://sculta.org/) | Browser pure-Rust WebAssembly 3D CAD workbench, watertight STL/STEP/3MF/GLB export, and Cloud MCP |
 
 ### **Logo与品牌设计** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
