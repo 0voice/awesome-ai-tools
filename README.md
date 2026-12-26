@@ -522,6 +522,7 @@
 |Pixelle-Video|AI 全自动短视频制作|免费|低|内容创作者|[点击进入](https://github.com/AIDC-AI/Pixelle-Video)|
 |AI-Video-Transcriber|AI视频转录器|免费|中|内容创作者|[点击进入](https://github.com/wendy7756/AI-Video-Transcriber?tab=readme-ov-file)|
 |KrillinAI|集成了视频翻译、配音和语音克隆，支持横屏和竖屏格式|开源免费|中|多语言内容创作者|[点击进入](https://github.com/krillinai/KrillinAI?tab=readme-ov-file)|
+| NeuLume OCR | 视频硬字幕 OCR 提取并导出 SRT/WebVTT（支持按时间戳搜索），批量图片/截图 OCR（最多 1,000 个文件，导出 JSONL/XLSX）；提供本地 stdio MCP 服务器与 7 个 Agent Skills，不解析 PDF、不转录音频 | 详见官网 | 中 | 开发者、AI Agent 用户、视频内容创作者 | [点击进入](https://ocr.neulume.ai/en/) |
 
 
 
