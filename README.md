@@ -1332,6 +1332,8 @@
 | FlowGPT Directory | 结合提示词社区与 AI 工具榜单，兼顾工具发现与提示工程探索 | 免费 | 低 | 提示工程师 | [点击进入](https://flowgpt.com/) |
 | AI-Compass | AI 百科全书开源项目，整合 AI 导航工具、Prompt 工程、LLM 测评、技术框架等模块 | 开源免费 | 中 | AI 学习者、开发者 | [点击进入](https://github.com/AI-Compass) |
 
+| 数卡星球 | AI 订阅垂直比价导航：每日对比 ChatGPT Plus、Claude、Gemini、Grok 订阅价格与中位行情，附账号要求、质保范围、支付失败排障、API 价格查询与成本计算器 | 免费 | 低 | 准备开通 AI 订阅、比价避坑的中文用户 | [点击进入](https://shukaplanet.com/) |
+
 ### **AI 模型聚合平台** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
 |---|---|---|---|---|---|
