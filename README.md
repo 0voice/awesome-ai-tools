@@ -490,6 +490,7 @@
 | Adobe Podcast AI | AI降噪、消除混响、电平调整 | 免费 | 低 | 播客主、音频创作者 | [点击进入](https://podcast.adobe.com/) |
 |LocalAI|运行任何模型- llm，视觉，语音，图像，视频-在任何硬件上|免费|中|音频创作者|[点击进入](https://github.com/mudler/LocalAI)|
 |short-video-factory|一键生成产品营销与泛内容短视频，AI批量自动剪辑，高颜值跨平台桌面端工具|开源免费|中|营销视频创作者|[点击进入](https://github.com/YILS-LIN/short-video-factory)|
+| Grok Music | 提示词/歌词生成完整人声歌曲、AI翻唱、歌曲续写、人声/伴奏叠加与12轨分轨 | 注册送20体验积分 | 低 | 音乐创作者、视频配乐与翻唱玩家 | [点击进入](https://grokmusic.io/) |
 
 
 
