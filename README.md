@@ -518,6 +518,7 @@
 |VideoCaptioner| 基于 LLM 的智能字幕助手 - 视频字幕生成、断句、校正、字幕翻译全流程处理|免费|低|多语言内容创作者|[点击进入](https://github.com/WEIFENG2333/VideoCaptioner)|
 |VideoLingo|Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组|基础免费|低|全球内容传播者|[点击进入](https://videolingo.io/zh)|
 |video-subtitle-remover|基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。|开源免费|中|社媒内容创作者|[点击进入](https://github.com/YaoFANGUK/video-subtitle-remover)|
+| Puriora | 在线 AI 视频硬字幕与文字水印消除工具（自动识别 + 手动框选，无模糊无裁剪，支持 1 小时 / 4 GiB 长视频），另提供免费浏览器端 SRT/VTT 编辑器与软/硬字幕检测工具 | 首次登录赠 40 免费积分（无水印导出） | 低 | 短视频创作者、出海团队、本地化剪辑师 | [点击进入](https://puriora.com/zh/video-subtitle-remover) |
 |RobustVideoMatting|RVM 专为稳定人物视频抠像设计|开源免费|中|播客、访谈内容制作者|[点击进入](https://github.com/PeterL1n/RobustVideoMatting)|
 |Pixelle-Video|AI 全自动短视频制作|免费|低|内容创作者|[点击进入](https://github.com/AIDC-AI/Pixelle-Video)|
 |AI-Video-Transcriber|AI视频转录器|免费|中|内容创作者|[点击进入](https://github.com/wendy7756/AI-Video-Transcriber?tab=readme-ov-file)|
