@@ -522,6 +522,7 @@
 |Pixelle-Video|AI 全自动短视频制作|免费|低|内容创作者|[点击进入](https://github.com/AIDC-AI/Pixelle-Video)|
 |AI-Video-Transcriber|AI视频转录器|免费|中|内容创作者|[点击进入](https://github.com/wendy7756/AI-Video-Transcriber?tab=readme-ov-file)|
 |KrillinAI|集成了视频翻译、配音和语音克隆，支持横屏和竖屏格式|开源免费|中|多语言内容创作者|[点击进入](https://github.com/krillinai/KrillinAI?tab=readme-ov-file)|
+|TranscriptWorks|免费转录和翻译，几乎支持所有语言，无需注册，可下载文字、SRT、VTT|免费|低|播客、访谈、视频内容制作者|[点击进入](https://transcriptworks.com/free-transcription)|
 
 
 
