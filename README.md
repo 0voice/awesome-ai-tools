@@ -25,6 +25,7 @@
 - 📝 **持续更新**：每周新增和淘汰工具，保持内容不过时
 
 - 🔰 **欢迎贡献**：任何人都可以提交 PR，一起维护这份合集
+- [Neo Cortex](https://neocortexai.in) - Suite of 40+ privacy-first Chrome extensions and iOS apps for AI chat archiving (ChatGPT, Claude, Gemini, DeepSeek), SEO analysis, and developer workflows.
 
 ##  📂 目录导航
 
