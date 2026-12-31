@@ -348,7 +348,7 @@
 | Stableboost | 基于 Stable Diffusion 的图像生成与优化 | 基础免费 | 中 | 设计师、AI 爱好者 | [点击进入](https://stableboost.io/) |
 | GPT-IMAGE-1 | OpenAI 新一代图像生成模型，通过文本生成高质量图片 | 有限免费 | 低 | 普通用户、设计师 | [点击进入](https://openai.com/gpt-image-1) |
 | Kling | 高质量图像与视频生成，可灵 AI 驱动 | 每日免费点数 | 低 | 短视频创作者、设计师 | [点击进入](https://kling.kuaishou.com/) |
-
+| Image2-6.app | GPT Image 2.6（Flare / Sunburst）在线 AI 生图与电商商品图精修，支持最多 4 张参考图、4K 输出与 6 款免登录本地图片工具 | 有限免费（新账号 8 积分 + 6 款免费工具） | 低 | 电商卖家、设计师、内容创作者 | [点击进入](https://image2-6.app/) |
 
 ### **在线设计与图片编辑** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
