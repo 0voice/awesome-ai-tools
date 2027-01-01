@@ -291,6 +291,7 @@
 | GetResponse AI Assistant | 专为邮件写作设计的AI助手| 有限免费 | 低 | 邮件营销人员 | [点击进入](https://www.getresponse.com/) |
 | AITalk | AI伙伴对话、雅思/托福备考、多场景口语练习 | 免费基础版 | 低 | 备考学生、出国留学 | [点击进入](https://aitalk.ai/) |
 | 觅讯 | 语音转文字+AI总结+视频会议 | 免费额度充足 | 低 | 小型团队、企业用户 | [点击进入](https://mixun.com/) |
+| Veselo AI | 聚合 306+ 文本/视频/图像/语音模型的统一 API 网关（OpenAI + Anthropic 协议）+ OAuth 2.1 远程 MCP + 83 个免费在线工具 | 83 个在线工具永久免费，API 按量付费 | 低 | 开发者、AI 创作者、团队 | [点击进入](https://veselo.ai/en/) |
 | HypoDocs | 实时团队协作文档，支持研究型内容生成| 免费试用 | 中 | 团队协作写作 | [点击进入](https://hypodocs.com/) |
 
 
