@@ -199,6 +199,7 @@
 | 文案狗 | 营销文案、广告语、标题、口号生成 | 基础免费 | 低 | 营销、广告、新媒体运营 | [点击进入](https://www.wenangou.com/) |
 | Lavender.ai | AI邮件助手，优化邮件文案与发送时机 | 有限免费 | 低 | 邮件营销人员、销售 | [点击进入](https://www.lavender.ai/) |
 | Frase.io | SERP分析、AI内容简报生成、SEO优化内容撰写 | 免费试用 | 中 | 内容营销团队 | [点击进入](https://www.frase.io/) |
+| Verpeak | AI搜索可见度与GEO优化平台，覆盖10大AI引擎品牌引用追踪、42个AI爬虫检测、/llms.txt与/pricing.md审计及Remote MCP | 免费工具免注册 | 低 | SEO团队、SaaS与电商增长团队 | [点击进入](https://verpeak.com/) |
 | 小沓AI | 品牌档案搭建、AI友好内容生成、全域流量占位 | 有限免费 | 低 | 品牌营销团队 | [点击进入](https://www.xiaoqia.ai/) |
 | 阿里妈妈·万相实验室 | 全域广告投放与创意生成，策略-创意-投放-度量全链路自动化 | 有限免费 | 中 | 阿里系商家、广告主 | [点击进入](https://www.alimama.com/) |
 | 微盟·智营销 | 私域流量运营，AI销售教练、智能朋友圈/社群SOP生成 | 有限免费 | 低 | 私域运营团队 | [点击进入](https://www.weimob.com/) |
