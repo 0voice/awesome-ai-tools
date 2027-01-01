@@ -1157,6 +1157,7 @@
 | DZ One (Digitalzone) | 首个完全免费的Agentic AI B2B需求挖掘平台 | 完全免费 | 中 | B2B营销团队 | [点击进入](https://www.demandgenreport.com/) |
 | Cordys CRM | 国内首个开源AI CRM系统，实现销售自动化 | 开源免费 | 中 | 企业、开发者 | [点击进入](https://blog.csdn.net/) |
 | NocoBase | 开源AI CRM，AI员工可参与数据处理、表单录入和工作流协作 | 开源免费 | 高 | 开发者、企业 | [点击进入](https://www.nocobase.com/) |
+| Leadsets | 通过 API 和 MCP 为 AI 智能体提供 B2B 数据，支持搜索企业和联系人、补充数据及验证工作邮箱 | 1,000 次免费数据补充，另有 100 条免费搜索记录，无需绑卡 | 中 | 销售团队、开发者、小型企业 | [点击进入](https://www.leadsets.ai/) |
 
 ### **工业与制造业** 
 | 工具名称 | 核心功能 | 免费额度 | 上手难度 | 适用人群 | 官方链接 |
