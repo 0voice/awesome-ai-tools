@@ -666,6 +666,7 @@
 | 通义灵码 (Tongyi Lingma) | 代码生成、注释、测试、注释翻译 | 个人免费 | 低 | 阿里云用户、Java/Python 开发者 | [点击进入](https://tongyi.aliyun.com/lingma) |
 | Amazon CodeWhisperer | 实时代码建议、安全扫描 | 个人免费 | 低 | AWS 用户、云原生开发者 | [点击进入](https://aws.amazon.com/cn/codewhisperer) |
 | Codeium | 代码补全、聊天、代码库感知 | 完全免费无限制 | 低 | 个人开发者、性价比优先者 | [点击进入](https://codeium.com/) |
+| Artificial Persona | 跨 AI 应用（Claude Code、Cursor、VS Code、Codex、ChatGPT）共享隔离记忆、`AGENTS.md`、skills 与 MCP 连接 | 个人免费 / MIT 本地版开源 | 低 | 开发者、顾问、团队 | [点击进入](https://artificialpersona.org) |
 | Tabnine | 本地化 AI 代码补全、隐私保护 | 免费基础版 | 低 | 注重隐私的开发者 | [点击进入](https://www.tabnine.com/) |
 | Replit Ghostwriter | 代码补全、解释、调试 | 免费基础版 | 低 | 在线编程学习者、教学场景 | [点击进入](https://replit.com/) |
 | Cody (Sourcegraph) | 代码库感知、仓库理解、代码审查 | 免费 | 中 | 大型代码库开发者 | [点击进入](https://sourcegraph.com/cody) |
